@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    color: black;
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: navy;
+    text-align: center;
+}
+
+h2 {
+    color: gray;
+    text-align: center;
+}
+
+h3 {
+    color: navy;
+    text-align: center;
+}
+
+.highlight-para {
+    background: #e8eef5;
+    padding: 10px;
+    border-left: 4px solid navy;
+}
+
+#key-takeaways {
+    background: navy;
+    color: white;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+#key-takeaways h3 {
+    color: white;
+}
+
+img {
+    display: block;
+    margin: 10px auto;
+    border: 1px solid gray;
+}
+
+.source {
+    color: gray;
+    font-size: 14px;
+    text-align: center;
+}
